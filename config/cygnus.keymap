@@ -16,6 +16,11 @@
             bindings = <&mo 3>;
             key-positions = <48 53>;
         };
+
+        bootloader_left {
+            bindings = <&bootloader>;
+            key-positions = <0 1 2>;
+        };
     };
 
     behaviors {
